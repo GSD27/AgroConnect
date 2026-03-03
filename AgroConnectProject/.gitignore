@@ -1,0 +1,89 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Logs and databases
+*.log
+*.sqlite3
+*.db
+*.db3
+
+# Data, datasets and model artifacts
+# Ignore common large data/model files generated during training or runtime
+data/
+datasets/
+*.csv
+*.tsv
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.joblib
+*.pkl
+models/
+model_weights/
+weights/
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb
+
+# Node / frontend
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment & secrets
+.env
+.env.*
+secrets.json
+credentials.json
+
+# Build / packaging
+dist/
+build/
+*.egg-info/
+
+# Backup and swap
+*~
+*.bak
+*.swp
+
+# Misc
+__MACOSX/

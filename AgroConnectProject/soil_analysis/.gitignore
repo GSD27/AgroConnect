@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Soil analysis artifacts
+*.csv
+datasets/
+data/
+models/
+*.pkl
+*.joblib
+
+# Jupyter
+.ipynb_checkpoints

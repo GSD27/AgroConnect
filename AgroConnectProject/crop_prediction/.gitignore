@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Data and models
+*.csv
+data/
+datasets/
+models/
+*.pkl
+*.h5
+*.joblib
+
+# Jupyter
+.ipynb_checkpoints
+
+# Logs
+*.log

@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Models, embeddings, and caches
+models/
+embeddings/
+*.pkl
+*.db
+*.sqlite3
+
+# Logs
+*.log
